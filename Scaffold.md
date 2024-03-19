@@ -16,6 +16,6 @@ As **Snack bars** deslizam por baixo da **bottom navigation bar**  inferior, enq
 
 O bottomNavigationBar é renderizado abaixo de persistenteFooterButtons e do corpo.
 
-Fonte: [Flutter API Documentation] (https://api.flutter.dev/flutter/material/Scaffold/bottomNavigationBar.html)
+Fonte: [Flutter API Documentation](https://api.flutter.dev/flutter/material/Scaffold/bottomNavigationBar.html)
 
 ![](https://github.com/fluttersimplificadobyneto/fluttersimplificado/blob/main/scaffold1.jpg)
