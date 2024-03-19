@@ -9,6 +9,11 @@ Um painel exibido na lateral do corpo, geralmente oculto em dispositivos móveis
 ## endDrawer
 A panel displayed to the side of the [body](https://api.flutter.dev/flutter/material/Scaffold/body.html), often hidden on mobile devices. Swipes in from right-to-left ([TextDirection.ltr](https://api.flutter.dev/flutter/dart-ui/TextDirection.html)) or left-to-right ([TextDirection.rtl](https://api.flutter.dev/flutter/dart-ui/TextDirection.html)) Fonte: [Flutter API Documentation](https://api.flutter.dev/flutter/material/Scaffold/endDrawer.html)
 
+
+## floatingActionButton
+Um botão exibido flutuando acima do corpo, no canto inferior direito.
+Fonte: [Flutter API Documentation] (https://api.flutter.dev/flutter/material/Scaffold/floatingActionButton.html)
+
 ## bottomNavigationBar 
 Uma barra de navegação inferior para exibir na parte inferior do andaime.
 
@@ -18,8 +23,5 @@ O bottomNavigationBar é renderizado abaixo de persistenteFooterButtons e do cor
 
 Fonte: [Flutter API Documentation](https://api.flutter.dev/flutter/material/Scaffold/bottomNavigationBar.html)
 
-## floatingActionButton
-Um botão exibido flutuando acima do corpo, no canto inferior direito.
-Fonte: [Flutter API Documentation] (https://api.flutter.dev/flutter/material/Scaffold/floatingActionButton.html)
 
 ![](https://github.com/fluttersimplificadobyneto/fluttersimplificado/blob/main/scaffold1.jpg)
