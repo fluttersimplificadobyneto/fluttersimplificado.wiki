@@ -6,4 +6,7 @@ Uma barra de aplicativos consiste em uma barra de ferramentas e potencialmente o
 ## drawer
 Um painel exibido na lateral do corpo, geralmente oculto em dispositivos móveis. Desliza da esquerda para a direita (TextDirection.ltr) ou da direita para a esquerda (TextDirection.rtl) Fonte: [Flutter API Documentation](https://api.flutter.dev/flutter/material/Scaffold/drawer.html)
 
+## endDrawer
+A panel displayed to the side of the [body](https://api.flutter.dev/flutter/material/Scaffold/body.html), often hidden on mobile devices. Swipes in from right-to-left ([TextDirection.ltr](https://api.flutter.dev/flutter/dart-ui/TextDirection.html)) or left-to-right ([TextDirection.rtl](https://api.flutter.dev/flutter/dart-ui/TextDirection.html)) Fonte: [Flutter API Documentation](https://api.flutter.dev/flutter/material/Scaffold/endDrawer.html)
+
 ![](https://github.com/fluttersimplificadobyneto/fluttersimplificado/blob/main/scaffold1.jpg)
