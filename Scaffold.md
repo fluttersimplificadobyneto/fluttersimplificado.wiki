@@ -2,8 +2,8 @@
 # Scaffold
 **Scaffold** vem do inglês e significa **Andaime**. Esse **widget** implementa a estrutura básica de layout visual do **Material Design**.
 ## appBar 
-Uma barra de aplicativos consiste em uma barra de ferramentas e potencialmente outros widgets, como TabBar e FlexibleSpaceBar. As barras de aplicativos normalmente expõem uma ou mais ações comuns com IconButtons que são opcionalmente seguidas por um PopupMenuButton para operações menos comuns (às vezes chamadas de "menu flutuante").
+Uma barra de aplicativos consiste em uma barra de ferramentas e potencialmente outros widgets, como TabBar e FlexibleSpaceBar. As barras de aplicativos normalmente expõem uma ou mais ações comuns com IconButtons que são opcionalmente seguidas por um PopupMenuButton para operações menos comuns (às vezes chamadas de "menu flutuante"). Fonte: [Flutter API Documentation](https://api.flutter.dev/flutter/material/Scaffold/appBar.html)
 ## drawer
-Um painel exibido na lateral do corpo, geralmente oculto em dispositivos móveis. Desliza da esquerda para a direita (TextDirection.ltr) ou da direita para a esquerda (TextDirection.rtl) Fonte:[Flutter API Documentation](https://api.flutter.dev/flutter/material/Scaffold/drawer.html)
+Um painel exibido na lateral do corpo, geralmente oculto em dispositivos móveis. Desliza da esquerda para a direita (TextDirection.ltr) ou da direita para a esquerda (TextDirection.rtl) Fonte: [Flutter API Documentation](https://api.flutter.dev/flutter/material/Scaffold/drawer.html)
 
 ![](https://github.com/fluttersimplificadobyneto/fluttersimplificado/blob/main/scaffold1.jpg)
