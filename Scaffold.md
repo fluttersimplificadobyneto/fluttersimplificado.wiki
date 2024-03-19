@@ -18,4 +18,8 @@ O bottomNavigationBar é renderizado abaixo de persistenteFooterButtons e do cor
 
 Fonte: [Flutter API Documentation](https://api.flutter.dev/flutter/material/Scaffold/bottomNavigationBar.html)
 
+## floatingActionButton
+Um botão exibido flutuando acima do corpo, no canto inferior direito.
+Fonte: [Flutter API Documentation] (https://api.flutter.dev/flutter/material/Scaffold/floatingActionButton.html)
+
 ![](https://github.com/fluttersimplificadobyneto/fluttersimplificado/blob/main/scaffold1.jpg)
