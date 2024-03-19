@@ -9,4 +9,13 @@ Um painel exibido na lateral do corpo, geralmente oculto em dispositivos móveis
 ## endDrawer
 A panel displayed to the side of the [body](https://api.flutter.dev/flutter/material/Scaffold/body.html), often hidden on mobile devices. Swipes in from right-to-left ([TextDirection.ltr](https://api.flutter.dev/flutter/dart-ui/TextDirection.html)) or left-to-right ([TextDirection.rtl](https://api.flutter.dev/flutter/dart-ui/TextDirection.html)) Fonte: [Flutter API Documentation](https://api.flutter.dev/flutter/material/Scaffold/endDrawer.html)
 
+## bottomNavigationBar 
+Uma barra de navegação inferior para exibir na parte inferior do andaime.
+
+As **Snack bars** deslizam por baixo da **bottom navigation bar**  inferior, enquanto as **bottom navigation bar**  são empilhadas na parte superior.
+
+O bottomNavigationBar é renderizado abaixo de persistenteFooterButtons e do corpo.
+
+Fonte: [Flutter API Documentation] (https://api.flutter.dev/flutter/material/Scaffold/bottomNavigationBar.html)
+
 ![](https://github.com/fluttersimplificadobyneto/fluttersimplificado/blob/main/scaffold1.jpg)
