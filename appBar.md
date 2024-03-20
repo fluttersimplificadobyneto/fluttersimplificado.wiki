@@ -5,7 +5,8 @@ Aqui você pode adicionar um widge, que ficará à esquerda do **title**. Se o w
 ## title
 Geralmente um **Text** para representar o Título da **appBar**, mas pode receber vários outros **widgets**
 
-## action
+## actions
 Aqui geralmente se usa um Icon ou mesmo um menu, podendo receber vários outros **widgets**
 
 ![appBar](https://github.com/fluttersimplificadobyneto/fluttersimplificado/blob/main/appBar1.png)
+![appBar Código](https://github.com/fluttersimplificadobyneto/fluttersimplificado/blob/main/appBar2_c%C3%B3digo.png)
