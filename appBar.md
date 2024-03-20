@@ -9,4 +9,5 @@ Geralmente um **Text** para representar o Título da **appBar**, mas pode recebe
 Aqui geralmente se usa um Icon ou mesmo um menu, podendo receber vários outros **widgets**
 
 ![appBar](https://github.com/fluttersimplificadobyneto/fluttersimplificado/blob/main/appBar1.png)
+
 ![appBar Código](https://github.com/fluttersimplificadobyneto/fluttersimplificado/blob/main/appBar2_c%C3%B3digo.png)
